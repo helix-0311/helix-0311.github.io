@@ -114,7 +114,7 @@ Even though I've paused major development work, I continue to add forces and cap
 
 But the world knows them as Marine Scout-Snipers.
 
-This six-Frame element is commanded by a Centurion Silencia, and it has one mission: find high-value EDF targets, engage them at extreme range, and deal decapitating strikes. In this game, the STA element did 58.5% of all damage. SIX Choir Frames did over 50% of the entire side's damage.
+This eight-unit element is commanded by a Centurion Silencia, and it has one mission: find high-value EDF targets, engage them at extreme range, and deal decapitating strikes. In this game, the STA element did 58.5% of all damage. EIGHT Choir units did over 50% of the entire side's damage.
 
 You can also see a huge shift in tactics in the Choir AI driver here: we were fighting at night, against both the STA element and a Returned element. The Returned kept the pressure on and moved forward while the Silencia stood off with their long guns and did enormous damage to my Command and ECM Frames especially, only targeting other Frames when they couldn't find a more high-value target.
 
